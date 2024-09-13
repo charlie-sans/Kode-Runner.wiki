@@ -1,6 +1,6 @@
 # Kode
 
-kode, one of the important pieces of coderunner.
+kode, one of the important pieces of kode-runner.
 this provides the in-game side's implementation for the client and supports the PMS(Project Management System) plus other features of the protocol.
 
 with Kode, you can write any of the supported programming languages and run them from resonite.
@@ -14,11 +14,8 @@ currently supported languages can be found [here](supported_languages.md)
 it's simple!
 just start the server, connect Kode to the server using the purple button and you can start coding!
 
-in order to have your code file be read and sent to the server, all you have to do is write a comment or block comment at the top of the file containing 2 different things:
-1. File_name
-2. Project_name
+here's some examples of how to run code in kode-runner!
 
-make sure to use a colon followed by a space like these examples:
 ```python
 """
 File_name: main.py
@@ -39,7 +36,7 @@ end program hello
 ```
 i spent an hour working on fixing up Fortran compatibility so that it wouldn't scream at you when trying to save the file.
 
-currently, being able to send input into the game is not availabe at the moment due to some issues with the client server connection.
+currently, being able to send input into the game is not available at the moment due to some issues with the client server connection.
 
 ---
 ## how the client does what it does
@@ -54,9 +51,9 @@ endpoints could be something like
 - /cat
 - /home
 - /house/whereismymargreta
-- /kode/documentation
+- /Kode/documentation
 
-With kode(yes that's the desks actual name) writing files inside resonite require a bit of information located at the top of the file.
+With Kode (yes that's the desks actual name) writing files inside resonite require a bit of information located at the top of the file.
 
 since the way the PMS System is laid out, we need to prefix our file with some information regarding what the name of the file and project it is.
 
