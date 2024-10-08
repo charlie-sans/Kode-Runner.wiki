@@ -5,11 +5,14 @@ This markdown document tells people / server or hardware developers how to imple
 for more infomation about the client, how it works and the code behind it, check out Code from the homepage of the wiki.
 
 
-Note: this is only a how i/charlie implement the official "reference" server and the steps i take to do so. this doesn't mean you should implement it the same way. so long as you get the main components down then everything else is
-up to you!
+Note: this is only a how we "Finite" implement the official "reference" server and the steps we take to do so. this doesn't mean you should implement it the same way. so long as you get the main components down then everything else is up to you!
 
 
 This implementation uses JSON to traverse data through the Project Management System from the client to the server.
+
+some key infomation for the readers of this document.
+we use websockets to send and receive infomation to and from the server aswell as json.
+
 
 When creating a project, all of the code should be popped into a "code/" folder for organsation, "though you can rename this to anything you wish" where the contents of the folder go as follows using a test project as a example.
 

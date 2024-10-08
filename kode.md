@@ -23,8 +23,6 @@ Project: test
 """
 print("hello world")
 ```
-
-that's a python example, in something like Fortran it would be 
 ```fortran
 !File_name: main.f90
 !Project: test
@@ -34,7 +32,6 @@ program hello
   print *, 'Hello, World!'
 end program hello
 ```
-i spent an hour working on fixing up Fortran compatibility so that it wouldn't scream at you when trying to save the file.
 
 currently, being able to send input into the game is not available at the moment due to some issues with the client server connection.
 
@@ -83,5 +80,9 @@ sometimes having a theme or a gizmo stick around for too long of a time can get 
 that's why kode supports add-ons and allows themes!
 
 inside the contents of kode lies a section called extra, this "folder" or slot list contains a section called api. it doesn't contain alot at the moment but it does have some helpful functions you can hook onto. 
-later on i want to expose the config variables to people ether via tags or varibles.
+later on we want to expose the config variables to people ether via tags or variables.
 
+
+---
+# what's next with kode?
+the next features can be found [here](to_do_list.md)

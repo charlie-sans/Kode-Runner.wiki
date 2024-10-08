@@ -28,4 +28,6 @@ currently CodeRunner supports the following programming languages for execution:
 
 i would like to preface that make allows users to 
 
-all build system  names here are case sensitive.
+all build system names / Programming languages here are case sensitive.
+
+this list includes the programming laguages and build systems aswell.
