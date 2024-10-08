@@ -71,6 +71,7 @@ Project: <name of project>
 """
 
 ```
+from there, you can then send the contents to the server which will in turn read these variables and put the files into the respective places
 ---
 ## kode and it's add-ons.
 

@@ -1,6 +1,6 @@
 # Welcome to Kode-runner!
 
-Code-runner is a interactive code editing environment for Resonite that allows you to run multiple programming languages inside your project
+Kode-runner is a interactive code editing environment for Resonite that allows you to run multiple programming languages inside your project
 
 This wiki contains information on all things Kode-runner, the server, the in-game client and the add-on system.
 more should be added soon so make sure to check back here once in awhile. 
